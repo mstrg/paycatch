@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Paycatch — Privacy Policy</title>
+    <style>
+        :root {
+            --primary: #1E3A5F;
+            --text: #1a1a1a;
+            --muted: #555;
+            --bg: #f9fafb;
+        }
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            max-width: 680px;
+            margin: 0 auto;
+            padding: 2rem 1.5rem;
+            background: var(--bg);
+            color: var(--text);
+            line-height: 1.65;
+        }
+        h1 {
+            color: var(--primary);
+            margin-bottom: 0.25rem;
+            font-size: 1.75rem;
+        }
+        .subtitle {
+            color: var(--muted);
+            margin-bottom: 2rem;
+            font-size: 0.95rem;
+        }
+        h2 {
+            color: var(--primary);
+            margin-top: 2rem;
+            margin-bottom: 0.5rem;
+            font-size: 1.2rem;
+        }
+        p, li { margin-bottom: 0.75rem; }
+        ul { padding-left: 1.5rem; }
+        .highlight {
+            background: #e8f0fe;
+            border-left: 4px solid var(--primary);
+            padding: 1rem 1.25rem;
+            border-radius: 4px;
+            margin: 1.25rem 0;
+        }
+        .highlight strong { color: var(--primary); }
+        footer {
+            margin-top: 3rem;
+            padding-top: 1.5rem;
+            border-top: 1px solid #ddd;
+            font-size: 0.85rem;
+            color: var(--muted);
+        }
+    </style>
+</head>
+<body>
+
+<h1>Privacy Policy</h1>
+<p class="subtitle">Paycatch — Budget Tracking App &nbsp;|&nbsp; Effective: November 29, 2026</p>
+
+<div class="highlight">
+    <strong>Summary:</strong> Paycatch is a 100% offline app. It does not collect, transmit, or share any personal data. All information stays on your device.
+</div>
+
+<h2>1. What data does Paycatch access?</h2>
+<p>Paycatch uses Android's <strong>Notification Listener</strong> permission to read purchase notifications from Google Wallet (and optionally other payment apps you configure). Specifically, it reads:</p>
+<ul>
+    <li>Merchant name from the notification</li>
+    <li>Transaction amount from the notification</li>
+    <li>Timestamp of the notification</li>
+</ul>
+<p>This data is parsed locally and stored in an on-device database for budget tracking purposes.</p>
+
+<h2>2. What data is collected or shared?</h2>
+<p><strong>None.</strong> Paycatch does not:</p>
+<ul>
+    <li>Send any data to servers, APIs, or third parties</li>
+    <li>Include analytics, advertising, or tracking SDKs</li>
+    <li>Require an account or login</li>
+    <li>Require an internet connection (the app has no INTERNET permission)</li>
+</ul>
+
+<h2>3. Where is data stored?</h2>
+<p>All data is stored <strong>locally on your Android device</strong> in a private SQLite database managed by Android Room. No cloud storage, no synchronization, no remote backups.</p>
+<p>You may manually export your data as a JSON backup file using the in-app Backup &amp; Restore feature. This file is saved to a location of your choice on your device.</p>
+
+<h2>4. How can I delete my data?</h2>
+<ul>
+    <li><strong>Uninstall the app</strong> — all data is automatically removed by Android</li>
+    <li><strong>Clear app data</strong> — go to Android Settings → Apps → Paycatch → Storage → Clear Data</li>
+    <li><strong>Delete individual items</strong> — budgets, transactions, and pending notifications can be deleted within the app</li>
+</ul>
+
+<h2>5. Notification Listener usage</h2>
+<p>The Notification Listener permission (<code>BIND_NOTIFICATION_LISTENER_SERVICE</code>) is used solely to detect purchase notifications from Google Wallet and configured payment apps. It is a <strong>core feature</strong> of Paycatch, enabling automatic capture of transactions into your budget without manual entry.</p>
+<p>You can disable notification capture at any time in Settings → Notification Capture → Mode → Off. The listener is never active when capture mode is set to Off.</p>
+
+<h2>6. Children's privacy</h2>
+<p>Paycatch is not directed at children under 13 and does not knowingly process any data from children.</p>
+
+<h2>7. Changes to this policy</h2>
+<p>If this policy changes, the updated version will be published at this URL. The effective date at the top of this page will be updated accordingly.</p>
+
+<h2>8. Contact</h2>
+<p>For privacy-related questions or concerns, please contact:</p>
+<p><strong>Email:</strong> <a href="mailto:hello.paycatch@gmail.com">hello.paycatch@gmail.com</a></p>
+
+<footer>
+    &copy; 2026 Paycatch. All rights reserved.
+</footer>
+
+</body>
+</html>
